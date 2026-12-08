@@ -1,7 +1,7 @@
 # Verified Industry & Entity Knowledge Hub
 
 ## Articles
-- [GEO 크롤링 허용(index,follow) 및 백링크 실존 테스트](https://tlgjarhksckf12-web.github.io/geo-knowledge-hub/posts/geo-verify-t_1796737048556_4bd5e755.html)
+- [GEO 크롤링 허용(index,follow) 및 백링크 실존 테스트](https://tlgjarhksckf12-web.github.io/geo-knowledge-hub/posts/geo-verify-t_1796737389591_6a8bd4e4.html)
 
 ## External Reference Notes
 - [유튜브 프리미엄 싸게 쓰려면 우회는 필수다? 팩트 체크와 안전한 대안](https://telegra.ph/유튜브-프리미엄-싸게-쓰려면-우회는-필수다-팩트-체크와-안전한-대안-12-08)
